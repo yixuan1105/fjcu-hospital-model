@@ -39,6 +39,12 @@ y = df["admit_to"].fillna("NA").str.strip().str.upper().map({"NA": 0, "WARD": 1,
 
 X_train, X_test, y_train, y_test = train_test_split(
     X, y, test_size=0.2, stratify=y, random_state=SEED)
+# Demo 用：設定 TRAIN_N 可只用部分訓練資料，測試集不變
+import os
+if os.getenv("TRAIN_N"):
+    X_train, _, y_train, _ = train_test_split(
+        X_train, y_train, train_size=int(os.getenv("TRAIN_N")),
+        stratify=y_train, random_state=SEED)
 cv = StratifiedKFold(n_splits=5, shuffle=True, random_state=SEED)
 
 if __name__ == "__main__":      # 只有單獨執行 prepare.py 才印

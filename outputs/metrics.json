@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 02:02",
+  "updatedAt": "2026-12-27 03:18",
   "labels": [
     "不住院",
     "住院",
@@ -17,7 +17,7 @@
       "auroc": "0.798",
       "logLoss": 0.4345,
       "driftStatus": "穩定",
-      "updatedAt": "2026-12-27 02:02",
+      "updatedAt": "2026-12-27 03:18",
       "trainAcc": "0.850"
     },
     {
@@ -36,7 +36,7 @@
         "learning_rate": 0.03
       },
       "driftStatus": "穩定",
-      "updatedAt": "2026-12-27 02:02",
+      "updatedAt": "2026-12-27 03:18",
       "auroc": "0.791",
       "logLoss": 0.4363
     },
@@ -51,7 +51,7 @@
       "auroc": "0.764",
       "logLoss": 0.4459,
       "driftStatus": "穩定",
-      "updatedAt": "2026-12-27 02:02",
+      "updatedAt": "2026-12-27 03:18",
       "trainAcc": "0.870"
     },
     {
@@ -65,7 +65,7 @@
       "auroc": "0.781",
       "logLoss": 0.4645,
       "driftStatus": "穩定",
-      "updatedAt": "2026-12-27 02:02",
+      "updatedAt": "2026-12-27 03:18",
       "trainAcc": "0.909"
     },
     {
@@ -79,7 +79,7 @@
       "auroc": "0.776",
       "logLoss": 0.4453,
       "driftStatus": "穩定",
-      "updatedAt": "2026-12-27 02:02",
+      "updatedAt": "2026-12-27 03:18",
       "trainAcc": "0.866"
     }
   ]

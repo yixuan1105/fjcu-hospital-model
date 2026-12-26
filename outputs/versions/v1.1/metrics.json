@@ -1,0 +1,86 @@
+{
+  "updatedAt": "2026-12-27 03:18",
+  "labels": [
+    "不住院",
+    "住院",
+    "加護病房"
+  ],
+  "models": [
+    {
+      "key": "logistic_regression",
+      "name": "Logistic Regression",
+      "trainSamples": 800,
+      "testSamples": 200,
+      "testAcc": "0.842",
+      "macroF1": "0.433",
+      "icuF1": "0.148",
+      "auroc": "0.798",
+      "logLoss": 0.4345,
+      "driftStatus": "穩定",
+      "updatedAt": "2026-12-27 03:18",
+      "trainAcc": "0.850"
+    },
+    {
+      "key": "catboost",
+      "name": "CatBoost",
+      "trainSamples": 800,
+      "testSamples": 200,
+      "trainAcc": "0.885",
+      "testAcc": "0.847",
+      "macroF1": "0.437",
+      "icuF1": "0.083",
+      "cvLogLoss": 0.4354,
+      "bestParams": {
+        "depth": 4,
+        "iterations": 400,
+        "learning_rate": 0.03
+      },
+      "driftStatus": "穩定",
+      "updatedAt": "2026-12-27 03:18",
+      "auroc": "0.791",
+      "logLoss": 0.4363
+    },
+    {
+      "key": "svm",
+      "name": "SVM",
+      "trainSamples": 800,
+      "testSamples": 200,
+      "testAcc": "0.846",
+      "macroF1": "0.453",
+      "icuF1": "0.154",
+      "auroc": "0.764",
+      "logLoss": 0.4459,
+      "driftStatus": "穩定",
+      "updatedAt": "2026-12-27 03:18",
+      "trainAcc": "0.870"
+    },
+    {
+      "key": "xgboost",
+      "name": "XGBoost",
+      "trainSamples": 800,
+      "testSamples": 200,
+      "testAcc": "0.833",
+      "macroF1": "0.425",
+      "icuF1": "0.074",
+      "auroc": "0.781",
+      "logLoss": 0.4645,
+      "driftStatus": "穩定",
+      "updatedAt": "2026-12-27 03:18",
+      "trainAcc": "0.909"
+    },
+    {
+      "key": "random_forest",
+      "name": "Random Forest",
+      "trainSamples": 800,
+      "testSamples": 200,
+      "testAcc": "0.847",
+      "macroF1": "0.392",
+      "icuF1": "0.000",
+      "auroc": "0.776",
+      "logLoss": 0.4453,
+      "driftStatus": "穩定",
+      "updatedAt": "2026-12-27 03:18",
+      "trainAcc": "0.866"
+    }
+  ]
+}
