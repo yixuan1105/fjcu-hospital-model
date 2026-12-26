@@ -1,0 +1,22 @@
+{
+  "models": [
+    {
+      "key": "catboost",
+      "name": "CatBoost",
+      "trainSamples": 800,
+      "testSamples": 200,
+      "trainAcc": "0.885",
+      "testAcc": "0.835",
+      "macroF1": "0.505",
+      "icuF1": "0.400",
+      "cvLogLoss": 0.4354,
+      "bestParams": {
+        "depth": 4,
+        "iterations": 400,
+        "learning_rate": 0.03
+      },
+      "driftStatus": "穩定",
+      "updatedAt": "2026-12-27 00:41"
+    }
+  ]
+}
