@@ -2,6 +2,27 @@
   "activeModelKey": "logistic_regression",
   "swapLogs": [
     {
+      "id": "ver-1798314152998",
+      "time": "2026-12-27 03:42",
+      "fromModel": "v1.1",
+      "toModel": "v1.0",
+      "reason": "版本歷程切換版本"
+    },
+    {
+      "id": "ver-1798314147515",
+      "time": "2026-12-27 03:42",
+      "fromModel": "v1.0",
+      "toModel": "v1.1",
+      "reason": "版本歷程切換版本"
+    },
+    {
+      "id": "ver-1798314144624",
+      "time": "2026-12-27 03:42",
+      "fromModel": "v1.1",
+      "toModel": "v1.0",
+      "reason": "版本歷程切換版本"
+    },
+    {
       "id": "ver-1798313931066",
       "time": "2026-12-27 03:38",
       "fromModel": "v1.0",
@@ -268,5 +289,5 @@
       "reason": "版本歷程切換版本"
     }
   ],
-  "activeVersion": "v1.1"
+  "activeVersion": "v1.0"
 }
