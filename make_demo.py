@@ -45,6 +45,11 @@ demo["_order"] = demo["判定"].map({"ICU": 0, "住院": 1, "出院": 2})
 demo["_score"] = demo["該類機率"].where(demo["判定"] == "出院", -demo["該類機率"])
 demo = demo.sort_values(["_order", "_score", "row_id"]).drop(columns=["_order", "_score"])
 demo.insert(0, "順位", range(1, len(demo) + 1))
+# 加上每個模型各自的判定與機率（接在最後面）
+for m, p in zip(models, preds):
+    one = p[["pred"] + [f"prob_{n}" for n in names]]
+    one.columns = [f"{m}_判定"] + [f"{m}_{n}機率" for n in names]
+    demo = demo.join(one, on="row_id")
 demo.to_csv(OUT_DIR / "demo30.csv", index=False, encoding="utf-8-sig")
 
 print(demo["判定"].value_counts())
